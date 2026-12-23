@@ -8,36 +8,59 @@ Resumen de estudio de los 5 temas del material de formación de la Fase 1, aplic
 
 ## 1. Historia de la animación
 
-La necesidad de representar el movimiento es anterior al cine: el arte rupestre (hace unos 30.000 años) y las vasijas griegas ya sugerían acción en imágenes fijas.
+La necesidad de representar el movimiento es anterior al cine: el arte rupestre (hace unos 30.000 años), las vasijas griegas y las 110 columnas del templo de Isis en Egipto, con la diosa en posiciones progresivas, ya sugerían acción en imágenes fijas (Williams, 2009).
 
-### Juguetes ópticos del siglo XIX
+### Precine: la ilusión del movimiento (siglo XIX)
 
-| Dispositivo | Cómo funciona |
+| Año | Hito |
 |---|---|
-| Taumatropo | Disco con una imagen en cada cara; al girarlo con cuerdas las imágenes se combinan |
-| Fenaquistiscopio | Disco con rendijas y otro con dibujos en secuencia; al girar y mirar por las rendijas se ve movimiento |
-| Zoótropo | Tambor con rendijas y una tira de dibujos en su interior |
+| 1824 | Peter Mark Roget plantea la «persistencia de la visión» (hoy refutada, pero origen de los instrumentos ópticos) |
+| — | Taumatropo: disco con una imagen en cada cara que se combinan al girarlo |
+| 1832 | Fenaquistiscopio: disco con rendijas y otro con dibujos en secuencia |
+| — | Zoótropo: tambor con rendijas y una tira de dibujos en su interior |
+| 1868 | Flipbook: bloc de dibujos que se hojea rápidamente |
+| 1872 | Eadweard Muybridge fotografía el galope de un caballo por encargo de Leland Stanford |
+| 1879 | Émile Reynaud inventa el praxinoscopio y crea secuencias en tiras transparentes |
 
-### Hitos principales
+### Hitos de la animación (1896 – 2016)
 
 ```mermaid
 timeline
-    title Hitos de la historia de la animación
-    1906 : Humorous Phases of Funny Faces (J. Stuart Blackton)
-    1908 : Fantasmagorie (Émile Cohl), primera película totalmente animada
-    1914 : Gertie el dinosaurio (Winsor McCay), personaje con personalidad
-    1915 : Patente del rotoscopio (Max Fleischer)
-    1928 : Steamboat Willie, sonido sincronizado (Disney)
-    1932 : Flowers and Trees, primer corto en Technicolor
-    1937 : Blancanieves y los siete enanos, primer largometraje animado en Technicolor con sonido
-    1952 : Neighbours, pixilación (Norman McLaren)
-    1986 : Luxo Jr. (John Lasseter), referencia de la animación digital
-    1993 : The Nightmare Before Christmas (stop motion)
-    1995 : Toy Story, primer largometraje completamente digital
-    2001 : El viaje de Chihiro (Hayao Miyazaki)
-    2002 : Gollum, captura de movimiento en The Two Towers
-    2016 : Historia de un oso, primer Oscar para una producción latinoamericana
+    title Hitos de la historia de la animación (según el OVA)
+    section Pioneros
+        1906 : Humorous Phases of Funny Faces (Blackton y Edison)
+        1908 : Fantasmagorie (Émile Cohl), primera película totalmente animada
+        1910 : La bella Lukanida (Starevich), primera animación con marionetas
+        1911 : Little Nemo in Slumberland (Winsor McCay)
+        1914 : Gertie el dinosaurio, primer protagonista con personalidad
+        1916 : Patente del rotoscopio (Max Fleischer)
+        1926 : Las aventuras del príncipe Achmed (Lotte Reiniger), siluetas
+    section Edad de oro
+        1928 : Steamboat Willie, sonido sincronizado
+        1932 : Flowers and Trees, primer corto en Technicolor
+        1937 : Blancanieves, primer largometraje en Technicolor con sonido
+        1952 : Neighbours (Norman McLaren), pixilación
+    section Televisión y nuevas escuelas
+        1960 : Los Picapiedra
+        1963 : Astro Boy abre el camino al anime
+        1974 : Heidi (Miyazaki y Takahata)
+    section Era digital
+        1986 : Luxo Jr. (John Lasseter)
+        1989 : The Abyss, primer personaje totalmente 3D
+        1995 : Toy Story, primer largometraje totalmente digital
+        2001 : El viaje de Chihiro
+        2002 : Gollum, captura de movimiento
+        2006 : Disney adquiere Pixar
+        2016 : Historia de un oso (Chile), primer Oscar latinoamericano
 ```
+
+### Preguntas de repaso
+
+1. ¿Qué principio óptico, hoy refutado, dio origen a los juguetes ópticos del siglo XIX?
+2. ¿Qué diferencia a *Humorous Phases of Funny Faces* (1906) de *Fantasmagorie* (1908)?
+3. ¿Por qué *Gertie el dinosaurio* es un hito para la animación de personajes?
+4. ¿Qué técnicas aportaron Fleischer (rotoscopio) y McLaren (pixilación)?
+5. ¿Qué cambió en la industria con *Toy Story* (1995)?
 
 **Aplicación:** el corto de Iara retoma la tradición del 2D de recortes (cut-out) y la animación de siluetas, pero digitalizada.
 
@@ -148,3 +171,10 @@ El OVA analiza *Tierra de osos* (Disney) como ejemplo de esta estructura.
 | Sociológico | Vive en el lago Tarapoto, cerca de Puerto Nariño (Amazonas); hija de Nayra; la comunidad la conoce por su canto |
 
 Usa esta misma ficha para Nayra, Tomás y Rosa. Los diseños visuales se desarrollan en la [guía 05](../../fase-3-ejecucion/guia-05/README.md).
+
+---
+
+## Referencias citadas en el OVA
+
+- Thomas, F., & Johnston, O. (1981). *The Illusion of Life: Disney Animation*. Abbeville Press.
+- Williams, R. (2009). *The Animator's Survival Kit* (ed. ampliada). Faber & Faber.
