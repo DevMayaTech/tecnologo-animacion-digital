@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200" font-family="Arial, Helvetica, sans-serif">
+  <rect width="900" height="1200" fill="#F4F1E8"/>
+  <rect width="900" height="170" fill="#1F4E5F"/>
+  <text x="450" y="70" text-anchor="middle" font-size="40" font-weight="bold" fill="#F28FA6">EL DELFÍN ROSADO</text>
+  <text x="450" y="110" text-anchor="middle" font-size="22" fill="#FFFFFF">Inia geoffrensis — modelamiento de un ser vivo</text>
+  <text x="450" y="145" text-anchor="middle" font-size="18" fill="#F5A65B">Nivel celular · Nivel organísmico · Nivel ecosistémico</text>
+
+  <!-- Nivel celular -->
+  <rect x="40" y="200" width="820" height="290" rx="20" fill="#FFFFFF" stroke="#F28FA6" stroke-width="4"/>
+  <circle cx="110" cy="250" r="30" fill="#F28FA6"/><text x="110" y="260" text-anchor="middle" font-size="28" font-weight="bold" fill="#fff">1</text>
+  <text x="160" y="262" font-size="28" font-weight="bold" fill="#1F4E5F">NIVEL CELULAR</text>
+  <ellipse cx="190" cy="390" rx="120" ry="80" fill="#FCE3E9" stroke="#D98C9A" stroke-width="3"/>
+  <circle cx="190" cy="390" r="28" fill="#D98C9A"/><text x="190" y="395" text-anchor="middle" font-size="13" fill="#fff">Núcleo</text>
+  <ellipse cx="120" cy="365" rx="20" ry="9" fill="#F5A65B"/><text x="120" y="345" text-anchor="middle" font-size="12" fill="#333">Mitocondria</text>
+  <circle cx="260" cy="420" r="6" fill="#3C7A6B"/><circle cx="245" cy="350" r="6" fill="#3C7A6B"/><text x="270" y="345" font-size="12" fill="#333">Ribosomas</text>
+  <text x="190" y="482" text-anchor="middle" font-size="13" fill="#333">Célula animal eucariota</text>
+  <text x="350" y="320" font-size="17" fill="#333">• Células eucariotas animales: con núcleo, sin pared celular.</text>
+  <text x="350" y="350" font-size="17" fill="#333">• Mitocondrias abundantes en músculos para nadar.</text>
+  <text x="350" y="380" font-size="17" fill="#333">• Mioglobina en el músculo: guarda oxígeno al bucear.</text>
+  <text x="350" y="410" font-size="17" fill="#333">• Capilares superficiales: dan el color rosado</text>
+  <text x="365" y="433" font-size="17" fill="#333">a la piel, más intenso en machos adultos.</text>
+  <text x="350" y="463" font-size="17" fill="#333">• Células somáticas con 44 cromosomas (2n = 44).</text>
+
+  <!-- Nivel organísmico -->
+  <rect x="40" y="510" width="820" height="320" rx="20" fill="#FFFFFF" stroke="#3C7A6B" stroke-width="4"/>
+  <circle cx="110" cy="560" r="30" fill="#3C7A6B"/><text x="110" y="570" text-anchor="middle" font-size="28" font-weight="bold" fill="#fff">2</text>
+  <text x="160" y="572" font-size="28" font-weight="bold" fill="#1F4E5F">NIVEL ORGANÍSMICO</text>
+  <path d="M90 700 Q150 620 300 650 Q380 665 420 700 L455 680 L445 720 L470 750 L420 735 Q350 770 230 755 Q160 745 120 720 L60 718 Q70 705 90 700 Z" fill="#F28FA6" stroke="#D98C9A" stroke-width="3"/>
+  <circle cx="130" cy="695" r="5" fill="#1F4E5F"/>
+  <path d="M250 655 Q265 630 290 652" fill="#D98C9A"/>
+  <text x="70" y="795" font-size="14" fill="#333">Hocico largo y flexible · cuello móvil · aleta dorsal baja</text>
+  <text x="500" y="610" font-size="17" fill="#333">• Mamífero acuático de agua dulce.</text>
+  <text x="500" y="640" font-size="17" fill="#333">• Mide hasta 2,5 m y pesa hasta 185 kg.</text>
+  <text x="500" y="670" font-size="17" fill="#333">• Respira aire por un espiráculo.</text>
+  <text x="500" y="700" font-size="17" fill="#333">• Ecolocalización: emite clics y</text>
+  <text x="515" y="723" font-size="17" fill="#333">«escucha» el eco para cazar.</text>
+  <text x="500" y="753" font-size="17" fill="#333">• Vértebras del cuello no fusionadas:</text>
+  <text x="515" y="776" font-size="17" fill="#333">gira la cabeza entre raíces.</text>
+  <text x="500" y="806" font-size="17" fill="#333">• Gestación de 11 meses, una cría.</text>
+
+  <!-- Nivel ecosistémico -->
+  <rect x="40" y="850" width="820" height="290" rx="20" fill="#FFFFFF" stroke="#1F4E5F" stroke-width="4"/>
+  <circle cx="110" cy="900" r="30" fill="#1F4E5F"/><text x="110" y="910" text-anchor="middle" font-size="28" font-weight="bold" fill="#fff">3</text>
+  <text x="160" y="912" font-size="28" font-weight="bold" fill="#1F4E5F">NIVEL ECOSISTÉMICO</text>
+  <rect x="70" y="940" width="150" height="50" rx="10" fill="#4F8A3C"/><text x="145" y="970" text-anchor="middle" font-size="15" fill="#fff">Plantas y algas</text>
+  <text x="235" y="972" font-size="24" fill="#1F4E5F">→</text>
+  <rect x="265" y="940" width="150" height="50" rx="10" fill="#3C7A6B"/><text x="340" y="970" text-anchor="middle" font-size="15" fill="#fff">Peces pequeños</text>
+  <text x="430" y="972" font-size="24" fill="#1F4E5F">→</text>
+  <rect x="460" y="940" width="150" height="50" rx="10" fill="#F28FA6"/><text x="535" y="970" text-anchor="middle" font-size="15" fill="#fff">Delfín rosado</text>
+  <text x="625" y="972" font-size="24" fill="#1F4E5F">←</text>
+  <rect x="655" y="940" width="180" height="50" rx="10" fill="#6B7A8F"/><text x="745" y="970" text-anchor="middle" font-size="15" fill="#fff">Amenazas humanas</text>
+  <text x="70" y="1030" font-size="17" fill="#333">• Hábitat: ríos Amazonas y Orinoco, lagos y bosques inundados (várzea).</text>
+  <text x="70" y="1060" font-size="17" fill="#333">• Depredador tope: controla poblaciones de peces; indica la salud del río.</text>
+  <text x="70" y="1090" font-size="17" fill="#333">• Amenazas: redes abandonadas, mercurio de la minería, represas, caza.</text>
+  <text x="70" y="1120" font-size="17" fill="#333">• Estado: En Peligro (UICN, 2018). Protegerlo protege todo el ecosistema.</text>
+  <text x="450" y="1180" text-anchor="middle" font-size="13" fill="#555">Fuentes: UICN (2018); WWF Colombia (2022); Fundación Omacha. Proyecto «Iara y el río que canta».</text>
+</svg>
