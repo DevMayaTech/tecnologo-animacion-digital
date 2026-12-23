@@ -4,7 +4,7 @@
 
 **Producto del proyecto en esta guía:** idea, logline y sinopsis del cortometraje (ver [desarrollo creativo](desarrollo-creativo.md)).
 
-**Resumen del material de formación:** [Desarrollo creativo (CF1): historia, técnicas, producción, narración y personajes](material-desarrollo-creativo.md).
+**Resumen del material de formación:** [Desarrollo creativo (CF1): historia, técnicas, producción, narración y personajes](material-desarrollo-creativo.md) · [Tecnologías de la información y la comunicación (TIC)](material-tic.md).
 
 | Evidencia | Nombre | Tipo |
 |---|---|---|
