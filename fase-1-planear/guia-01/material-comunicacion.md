@@ -125,7 +125,7 @@ flowchart TD
 | Audiencia | Adaptar estilo, tono y contenido al público | Niños y familias: frases cortas y vocabulario sencillo en la sinopsis |
 | Propósito | Motivo por el que se comunica: informar, persuadir, narrar, explicar | El corto narra; el pitch de la guía 09 persuade |
 | Contexto | Entorno social, cultural o histórico que influye en la interpretación | Comunidad ribereña de Puerto Nariño, Amazonas |
-| Estilo | Manera particular de escribir o hablar: formal, informal, académico, coloquial | Informes en estilo académico; las dos únicas palabras de Tomás («¿Qué pasa?», «¡Gracias!») en estilo coloquial |
+| Estilo | Manera particular de escribir o hablar: formal, informal, académico, coloquial | Informes en estilo académico; las dos únicas intervenciones de Tomás («¿Qué pasa?», «¡Gracias!») en estilo coloquial |
 | Tono | Actitud hacia el tema y la audiencia: serio, humorístico, crítico | Esperanzador, sin culpar al público |
 | Claridad | Que el mensaje se entienda fácilmente, al hablar y al escribir | Una acción por escena en la escaleta |
 | Estructura | Organización lógica: introducción, desarrollo, conclusión | Tres actos del guion; introducción, desarrollo y conclusión en los informes |
