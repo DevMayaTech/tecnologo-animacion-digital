@@ -2,7 +2,7 @@
 
 Resumen de estudio de los temas del componente de comunicación (competencia 240201524, *Desarrollar procesos comunicativos*), aplicado al proyecto «Iara y el río que canta». Apoya las evidencias [GA1-240201524-AA1-EV01](GA1-240201524-AA1-EV01.md) y [GA1-240201524-AA2-EV01](GA1-240201524-AA2-EV01.md).
 
-> Los temas 1 a 4 se redactaron a partir de sus títulos; el tema 5 sigue la síntesis del material. Ajusta los conceptos al texto del material de Zajuna si difieren.
+> Los temas 1 a 4 se redactaron a partir de sus títulos; los temas 5 y 6 siguen las síntesis del material. Ajusta los conceptos al texto del material de Zajuna si difieren.
 
 ## 1. El modelo de comunicación transaccional
 
@@ -93,6 +93,57 @@ flowchart TD
 
 Error común: usar un conector que no corresponde a la relación real, como «por lo tanto» entre dos ideas que no son causa y efecto.
 
+## 6. Escribir en la comunicación oral y escrita
+
+La escritura permite transmitir pensamientos, ideas, emociones y conocimientos. Escritura y oralidad se **complementan** en la comunicación efectiva.
+
+```mermaid
+flowchart TD
+    W[Escribir en la comunicación oral y escrita] --> P[Transmite pensamientos, ideas, emociones y conocimientos; complementa la oralidad]
+    P --> E[Elementos más importantes]
+    P --> R[Relación escritura – oralidad]
+    P --> O[Objetivos]
+    E --> E1[Audiencia]
+    E --> E2[Propósito]
+    E --> E3[Contexto]
+    E --> E4[Estilo]
+    E --> E5[Tono]
+    E --> E6[Claridad]
+    E --> E7[Estructura]
+    R --> R1[Ambas requieren organización mental, claridad y atención a la audiencia]
+    R --> R2[Se refuerzan mutuamente: un buen escritor suele ser un buen orador]
+    O --> O1[Escribir para informar]
+    O --> O2[Escribir para persuadir]
+    O --> O3[Escribir para expresar]
+    O --> O4[Hablar para conectar]
+```
+
+### Elementos más importantes
+
+| Elemento | Definición | En el proyecto |
+|---|---|---|
+| Audiencia | Adaptar estilo, tono y contenido al público | Niños y familias: frases cortas y vocabulario sencillo en la sinopsis |
+| Propósito | Motivo por el que se comunica: informar, persuadir, narrar, explicar | El corto narra; el pitch de la guía 09 persuade |
+| Contexto | Entorno social, cultural o histórico que influye en la interpretación | Comunidad ribereña de Puerto Nariño, Amazonas |
+| Estilo | Manera particular de escribir o hablar: formal, informal, académico, coloquial | Informes en estilo académico; las dos únicas intervenciones de Tomás («¿Qué pasa?», «¡Gracias!») en estilo coloquial |
+| Tono | Actitud hacia el tema y la audiencia: serio, humorístico, crítico | Esperanzador, sin culpar al público |
+| Claridad | Que el mensaje se entienda fácilmente, al hablar y al escribir | Una acción por escena en la escaleta |
+| Estructura | Organización lógica: introducción, desarrollo, conclusión | Tres actos del guion; introducción, desarrollo y conclusión en los informes |
+
+### Relación entre escritura y oralidad
+
+- Ambas exigen **organización mental**, **claridad** en la exposición y **atención a la audiencia**.
+- Se **refuerzan mutuamente**: escribir el guion de una exposición mejora la presentación oral, y explicar una idea en voz alta ayuda a escribirla mejor.
+
+### Objetivos de la comunicación escrita y oral
+
+| Objetivo | Qué busca | Evidencia relacionada |
+|---|---|---|
+| Escribir para informar | Transmitir conocimientos | Informes de la guía 01 y la infografía de la guía 02 |
+| Escribir para persuadir | Influir en opiniones o comportamientos | Pitch y CANVAS de la guía 09 |
+| Escribir para expresar | Dar forma a ideas y pensamientos | Guion literario de la guía 02 |
+| Hablar para conectar | Crear un vínculo inmediato con el oyente | Video de la comunicación (GA1-240201524-AA1-EV01) y exposición del animatic |
+
 ## Aplicación al proyecto
 
 | Concepto | En «Iara y el río que canta» |
@@ -111,6 +162,7 @@ Error común: usar un conector que no corresponde a la relación real, como «po
 3. Da un ejemplo de reflexividad en tu forma de comunicarte con tus compañeros.
 4. ¿Cómo influye una red social en la forma en que te informas? ¿Y la animación en la forma en que un niño entiende un problema ambiental?
 5. Reescribe la sinopsis del corto usando al menos un conector de cada tipo de relación.
+6. Define audiencia, propósito, tono y estilo para la sinopsis del corto y para el informe de contenidos comunicativos.
 
 ## Referencias
 
