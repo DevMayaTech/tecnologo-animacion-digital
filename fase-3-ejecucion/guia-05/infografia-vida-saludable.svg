@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1100" viewBox="0 0 900 1100" font-family="Arial, Helvetica, sans-serif">
+  <rect width="900" height="1100" fill="#F3F8F1"/>
+  <rect width="900" height="150" fill="#3C7A6B"/>
+  <text x="450" y="70" text-anchor="middle" font-size="40" font-weight="bold" fill="#fff">ESTILOS DE VIDA SALUDABLE</text>
+  <text x="450" y="112" text-anchor="middle" font-size="22" fill="#F5E6A8">Para quienes trabajamos frente a una pantalla</text>
+  <g font-size="18" fill="#333">
+    <rect x="40" y="180" width="400" height="260" rx="18" fill="#fff" stroke="#F5A65B" stroke-width="4"/>
+    <text x="70" y="225" font-size="26" font-weight="bold" fill="#C46A1C">Actividad física</text>
+    <text x="70" y="265">• 150 min por semana de</text><text x="88" y="290">actividad moderada (OMS).</text>
+    <text x="70" y="325">• Caminar, bailar, montar bicicleta.</text>
+    <text x="70" y="360">• Fuerza 2 veces por semana.</text>
+    <text x="70" y="395">• Estiramientos al iniciar el día.</text>
+
+    <rect x="460" y="180" width="400" height="260" rx="18" fill="#fff" stroke="#4F8A3C" stroke-width="4"/>
+    <text x="490" y="225" font-size="26" font-weight="bold" fill="#3E6E2F">Alimentación</text>
+    <text x="490" y="265">• Plato: ½ verduras y frutas,</text><text x="508" y="290">¼ proteína, ¼ cereales.</text>
+    <text x="490" y="325">• 8 vasos de agua al día.</text>
+    <text x="490" y="360">• Menos azúcar y ultraprocesados.</text>
+    <text x="490" y="395">• Horarios regulares de comida.</text>
+
+    <rect x="40" y="460" width="400" height="260" rx="18" fill="#fff" stroke="#1F4E5F" stroke-width="4"/>
+    <text x="70" y="505" font-size="26" font-weight="bold" fill="#1F4E5F">Descanso</text>
+    <text x="70" y="545">• Dormir 7 a 9 horas.</text>
+    <text x="70" y="580">• Sin pantallas 1 hora antes</text><text x="88" y="605">de dormir.</text>
+    <text x="70" y="640">• Regla 20-20-20: cada 20 min,</text><text x="88" y="665">mirar a 20 pies (6 m) por 20 s.</text>
+
+    <rect x="460" y="460" width="400" height="260" rx="18" fill="#fff" stroke="#F28FA6" stroke-width="4"/>
+    <text x="490" y="505" font-size="26" font-weight="bold" fill="#B85C74">Salud mental</text>
+    <text x="490" y="545">• Pausas y respiración profunda.</text>
+    <text x="490" y="580">• Compartir con familia y amigos.</text>
+    <text x="490" y="615">• Organizar tareas por bloques.</text>
+    <text x="490" y="650">• Pedir ayuda cuando se necesite.</text>
+
+    <rect x="40" y="740" width="820" height="230" rx="18" fill="#fff" stroke="#6B7A8F" stroke-width="4"/>
+    <text x="70" y="785" font-size="26" font-weight="bold" fill="#4A5566">Ergonomía en el puesto de animación</text>
+    <text x="70" y="825">• Pantalla a la altura de los ojos, a un brazo de distancia.</text>
+    <text x="70" y="860">• Espalda apoyada, pies en el piso, rodillas a 90°.</text>
+    <text x="70" y="895">• Muñeca neutra sobre la tableta; alternar la mano de apoyo del teclado.</text>
+    <text x="70" y="930">• Pausa activa de 5 minutos cada hora.</text>
+  </g>
+  <text x="450" y="1030" text-anchor="middle" font-size="24" font-weight="bold" fill="#3C7A6B">Muévete · Come bien · Descansa · Conéctate</text>
+  <text x="450" y="1075" text-anchor="middle" font-size="14" fill="#666">Fuentes: OMS (2020), Directrices sobre actividad física; ICBF, Guías alimentarias para la población colombiana.</text>
+</svg>
