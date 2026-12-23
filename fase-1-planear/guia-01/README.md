@@ -4,6 +4,8 @@
 
 **Producto del proyecto en esta guía:** idea, logline y sinopsis del cortometraje (ver [desarrollo creativo](desarrollo-creativo.md)).
 
+**Resumen del material de formación:** [Desarrollo creativo (CF1): historia, técnicas, producción, narración y personajes](material-desarrollo-creativo.md).
+
 | Evidencia | Nombre | Tipo |
 |---|---|---|
 | [GA1-220501046-AA1-EV01](GA1-220501046-AA1-EV01.md) | Mapa conceptual. Software y servicios de internet | Diagrama |
