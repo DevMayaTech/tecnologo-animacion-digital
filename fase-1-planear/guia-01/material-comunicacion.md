@@ -1,8 +1,8 @@
-# Material de formación: la comunicación como proceso transaccional
+# Material de formación: comunicación oral y escrita
 
 Resumen de estudio de los temas del componente de comunicación (competencia 240201524, *Desarrollar procesos comunicativos*), aplicado al proyecto «Iara y el río que canta». Apoya las evidencias [GA1-240201524-AA1-EV01](GA1-240201524-AA1-EV01.md) y [GA1-240201524-AA2-EV01](GA1-240201524-AA2-EV01.md).
 
-> Redactado a partir de los títulos de los temas. Ajusta los conceptos al texto del material de Zajuna si difieren.
+> Los temas 1 a 4 se redactaron a partir de sus títulos; el tema 5 sigue la síntesis del material. Ajusta los conceptos al texto del material de Zajuna si difieren.
 
 ## 1. El modelo de comunicación transaccional
 
@@ -52,6 +52,47 @@ El canal no es neutro. Para Marshall McLuhan (1964), «el medio es el mensaje»:
 
 El individuo también influye en el medio: comenta, comparte y crea contenido. Por eso se requiere **lectura crítica**: verificar fuentes, distinguir opinión de información y reconocer la intención de cada mensaje.
 
+## 5. El relacionamiento: relacionar ideas en un texto
+
+Relacionar ideas en un texto mejora la **comprensión** y la **expresión**. Sirve para conectar ideas, conceptos y estructuras de manera coherente; en la lectura y la escritura cumple dos funciones clave: **mejorar la comprensión** y **organizar la información**.
+
+```mermaid
+flowchart TD
+    R[El relacionamiento] --> C[Relacionar ideas en un texto mejora la comprensión y la expresión]
+    C -->|¿para qué sirve?| S[Conectar ideas, conceptos y estructuras de manera coherente]
+    S -->|en la lectura y la escritura| F[Mejorar la comprensión y organizar la información]
+    C --> E[Elementos clave]
+    C --> B[Beneficios]
+    C --> K[Características]
+    C --> X[Errores comunes]
+    E --> E1[Elemento semiótico]
+    E --> E2[Elemento interpretativo]
+    B --> B1[Producción escrita, adaptabilidad, comprensión crítica]
+    K --> K1[Claridad, coherencia, evidencia]
+    X --> X1[Falta de coherencia lógica, uso incorrecto de conectores]
+```
+
+| Aspecto | Qué significa | Ejemplo en el proyecto |
+|---|---|---|
+| Elemento semiótico | Los signos que portan sentido: palabras, imágenes, sonidos, colores | En el storyboard, el rosa intenso de Iara significa emoción y el gris de la red, peligro |
+| Elemento interpretativo | Cómo el lector conecta esos signos con lo que ya sabe | El público entiende que la red es una amenaza aunque nadie lo diga |
+| Claridad | Una idea por oración o por plano, sin ambigüedad | Cada escena de la escaleta tiene una sola acción principal |
+| Coherencia | Todas las ideas apuntan al mismo tema y siguen un orden lógico | Planteamiento → confrontación → resolución |
+| Evidencia | Las afirmaciones se apoyan en datos o fuentes | El informe cita datos sobre redes abandonadas y delfines rosados |
+
+### Conectores para relacionar ideas
+
+| Relación | Conectores | Ejemplo |
+|---|---|---|
+| Adición | además, también, asimismo | Iara canta; **además**, guía a la comunidad. |
+| Contraste | sin embargo, pero, en cambio | Tomás rema; **sin embargo**, no encuentran a Nayra. |
+| Causa | porque, ya que, debido a | Iara pierde la voz **porque** el miedo la paraliza. |
+| Consecuencia | por lo tanto, así que, en consecuencia | La red se recupera; **por lo tanto**, el río queda más limpio. |
+| Orden | primero, luego, finalmente | **Primero** el desarrollo, **luego** la preproducción. |
+| Ejemplo | por ejemplo, es decir | Las TIC, **por ejemplo** Krita y Blender, apoyan la producción. |
+
+Error común: usar un conector que no corresponde a la relación real, como «por lo tanto» entre dos ideas que no son causa y efecto.
+
 ## Aplicación al proyecto
 
 | Concepto | En «Iara y el río que canta» |
@@ -69,6 +110,7 @@ El individuo también influye en el medio: comenta, comparte y crea contenido. P
 2. ¿Por qué en el modelo transaccional se habla de «comunicadores» y no de emisor y receptor?
 3. Da un ejemplo de reflexividad en tu forma de comunicarte con tus compañeros.
 4. ¿Cómo influye una red social en la forma en que te informas? ¿Y la animación en la forma en que un niño entiende un problema ambiental?
+5. Reescribe la sinopsis del corto usando al menos un conector de cada tipo de relación.
 
 ## Referencias
 
