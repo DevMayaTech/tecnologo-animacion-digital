@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" font-family="Arial, Helvetica, sans-serif">
+  <rect width="1600" height="520" fill="#1A1A1A"/>
+  <text x="40" y="55" font-size="32" font-weight="bold" fill="#fff">Color script — «Iara y el río que canta»</text>
+  <defs>
+    <linearGradient id="s1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5A65B"/><stop offset="0.55" stop-color="#F9D29D"/><stop offset="0.56" stop-color="#3C7A6B"/><stop offset="1" stop-color="#2E6357"/></linearGradient>
+    <linearGradient id="s2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B7D3D6"/><stop offset="0.55" stop-color="#E7EEE9"/><stop offset="0.56" stop-color="#3C7A6B"/><stop offset="1" stop-color="#284F47"/></linearGradient>
+    <linearGradient id="s3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2F5D6B"/><stop offset="1" stop-color="#0E2A33"/></linearGradient>
+    <linearGradient id="s4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9FD3E6"/><stop offset="0.5" stop-color="#E9F4F7"/><stop offset="0.51" stop-color="#C79A6A"/><stop offset="1" stop-color="#4F8A3C"/></linearGradient>
+    <linearGradient id="s5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E6B36F"/><stop offset="0.55" stop-color="#C98B54"/><stop offset="0.56" stop-color="#2E5E54"/><stop offset="1" stop-color="#1F3F3A"/></linearGradient>
+    <linearGradient id="s6" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7A3E6E"/><stop offset="0.45" stop-color="#F07F5B"/><stop offset="0.56" stop-color="#F5A65B"/><stop offset="1" stop-color="#1F4E5F"/></linearGradient>
+    <linearGradient id="s7" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#101C33"/><stop offset="0.55" stop-color="#1F2F4F"/><stop offset="0.56" stop-color="#1F4E5F"/><stop offset="1" stop-color="#0B1E26"/></linearGradient>
+    <linearGradient id="s8" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8FD0F0"/><stop offset="0.5" stop-color="#FFF4D6"/><stop offset="0.51" stop-color="#5FA88F"/><stop offset="1" stop-color="#3C7A6B"/></linearGradient>
+  </defs>
+  <g>
+    <rect x="40" y="90" width="180" height="101" fill="url(#s1)"/><circle cx="130" cy="150" r="10" fill="#F28FA6"/>
+    <rect x="230" y="90" width="180" height="101" fill="url(#s2)"/><rect x="330" y="142" width="40" height="6" fill="#6B7A8F"/>
+    <rect x="420" y="90" width="180" height="101" fill="url(#s3)"/><path d="M440 110 l140 70 M460 100 l120 90 M440 150 l150 -40" stroke="#6B7A8F" stroke-width="3"/>
+    <rect x="610" y="90" width="180" height="101" fill="url(#s4)"/>
+    <rect x="800" y="90" width="180" height="101" fill="url(#s5)"/>
+    <rect x="990" y="90" width="180" height="101" fill="url(#s6)"/><circle cx="1080" cy="150" r="10" fill="#F28FA6"/><path d="M1095 140 q8 -8 16 0 M1100 155 q10 -8 20 0" stroke="#FFE2B0" stroke-width="3" fill="none"/>
+    <rect x="1180" y="90" width="180" height="101" fill="url(#s7)"/><circle cx="1230" cy="140" r="6" fill="#FFD27A"/><circle cx="1300" cy="135" r="6" fill="#FFD27A"/>
+    <rect x="1370" y="90" width="180" height="101" fill="url(#s8)"/>
+  </g>
+  <g font-size="16" fill="#fff" font-weight="bold">
+    <text x="40" y="220">1 Amanecer</text><text x="230" y="220">2 Motor</text><text x="420" y="220">3 La red</text><text x="610" y="220">4 Orilla</text>
+    <text x="800" y="220">5 Búsqueda</text><text x="990" y="220">6 El canto</text><text x="1180" y="220">7 Liberación</text><text x="1370" y="220">8 Río limpio</text>
+  </g>
+  <g font-size="14" fill="#CCC">
+    <text x="40" y="245">Cálido, esperanza</text><text x="230" y="245">Desaturado, alerta</text><text x="420" y="245">Frío, oscuro, miedo</text><text x="610" y="245">Luz plena, calidez</text>
+    <text x="800" y="245">Ocre, cansancio</text><text x="990" y="245">Atardecer, clímax</text><text x="1180" y="245">Noche + luz cálida</text><text x="1370" y="245">Brillante, renovación</text>
+  </g>
+  <text x="40" y="300" font-size="18" fill="#fff">Curva emocional</text>
+  <polyline points="130,420 320,450 510,500 700,410 890,440 1080,330 1270,360 1460,320" fill="none" stroke="#F28FA6" stroke-width="5"/>
+  <g fill="#F28FA6"><circle cx="130" cy="420" r="7"/><circle cx="320" cy="450" r="7"/><circle cx="510" cy="500" r="7"/><circle cx="700" cy="410" r="7"/><circle cx="890" cy="440" r="7"/><circle cx="1080" cy="330" r="7"/><circle cx="1270" cy="360" r="7"/><circle cx="1460" cy="320" r="7"/></g>
+  <text x="1500" y="330" font-size="14" fill="#CCC">alta</text><text x="540" y="505" font-size="14" fill="#CCC">baja</text>
+</svg>

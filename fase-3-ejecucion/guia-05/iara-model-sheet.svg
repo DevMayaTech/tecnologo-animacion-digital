@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Arial, Helvetica, sans-serif">
+  <rect width="1600" height="900" fill="#FAF7F0"/>
+  <text x="40" y="60" font-size="40" font-weight="bold" fill="#1F4E5F">IARA — Model sheet</text>
+  <text x="40" y="95" font-size="20" fill="#555">Delfín rosado joven · largo 1,2 m · cabeza : cuerpo = 1 : 2,5 · «Iara y el río que canta»</text>
+  <g stroke="#B9C4CC" stroke-dasharray="6 6">
+    <line x1="40" y1="250" x2="1100" y2="250"/><line x1="40" y1="380" x2="1100" y2="380"/><line x1="40" y1="500" x2="1100" y2="500"/>
+  </g>
+  <text x="1110" y="255" font-size="14" fill="#888">lomo</text><text x="1110" y="385" font-size="14" fill="#888">ojo</text><text x="1110" y="505" font-size="14" fill="#888">vientre</text>
+
+  <!-- Perfil -->
+  <g transform="translate(60,0)">
+    <path d="M40 395 Q60 380 110 378 Q160 300 280 255 Q420 235 520 300 Q570 335 600 380 L650 330 Q660 360 640 395 Q665 430 650 460 L600 410 Q560 470 450 495 Q320 515 210 480 Q150 455 120 420 Q70 418 40 395 Z" fill="#F28FA6" stroke="#B85C74" stroke-width="5"/>
+    <path d="M300 255 Q330 225 370 248" fill="#E27A93" stroke="#B85C74" stroke-width="4"/>
+    <path d="M260 440 Q300 500 360 470" fill="#E27A93" stroke="#B85C74" stroke-width="4"/>
+    <path d="M120 420 Q220 470 350 480" fill="none" stroke="#FBD3DC" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="175" cy="378" r="16" fill="#fff" stroke="#1F4E5F" stroke-width="3"/><circle cx="170" cy="378" r="9" fill="#1F4E5F"/><circle cx="166" cy="373" r="3" fill="#fff"/>
+    <path d="M50 400 Q90 412 125 404" fill="none" stroke="#B85C74" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="240" cy="284" r="6" fill="#B85C74"/>
+    <text x="300" y="560" text-anchor="middle" font-size="22" font-weight="bold" fill="#1F4E5F">PERFIL</text>
+  </g>
+
+  <!-- Frente -->
+  <g transform="translate(820,0)">
+    <ellipse cx="140" cy="380" rx="120" ry="130" fill="#F28FA6" stroke="#B85C74" stroke-width="5"/>
+    <ellipse cx="140" cy="440" rx="40" ry="55" fill="#E27A93" stroke="#B85C74" stroke-width="4"/>
+    <circle cx="90" cy="365" r="18" fill="#fff" stroke="#1F4E5F" stroke-width="3"/><circle cx="92" cy="367" r="10" fill="#1F4E5F"/>
+    <circle cx="190" cy="365" r="18" fill="#fff" stroke="#1F4E5F" stroke-width="3"/><circle cx="188" cy="367" r="10" fill="#1F4E5F"/>
+    <path d="M115 480 Q140 495 165 480" fill="none" stroke="#B85C74" stroke-width="4" stroke-linecap="round"/>
+    <path d="M25 440 L-25 500 L40 470 Z" fill="#E27A93" stroke="#B85C74" stroke-width="4"/>
+    <path d="M255 440 L305 500 L240 470 Z" fill="#E27A93" stroke="#B85C74" stroke-width="4"/>
+    <text x="140" y="560" text-anchor="middle" font-size="22" font-weight="bold" fill="#1F4E5F">FRENTE</text>
+  </g>
+
+  <!-- Expresiones -->
+  <text x="40" y="630" font-size="24" font-weight="bold" fill="#1F4E5F">Expresiones (ojo + boca)</text>
+  <g font-size="16" fill="#333" text-anchor="middle">
+    <g transform="translate(110,720)"><circle r="50" fill="#F28FA6" stroke="#B85C74" stroke-width="3"/><path d="M-22 -8 Q-12 -20 -2 -8 M8 -8 Q18 -20 28 -8" stroke="#1F4E5F" stroke-width="4" fill="none"/><path d="M-18 15 Q0 32 18 15" stroke="#B85C74" stroke-width="4" fill="none"/><text y="80">Alegría</text></g>
+    <g transform="translate(260,720)"><circle r="50" fill="#F28FA6" stroke="#B85C74" stroke-width="3"/><circle cx="-14" cy="-8" r="11" fill="#fff" stroke="#1F4E5F" stroke-width="3"/><circle cx="14" cy="-8" r="11" fill="#fff" stroke="#1F4E5F" stroke-width="3"/><circle cx="-14" cy="-8" r="4" fill="#1F4E5F"/><circle cx="14" cy="-8" r="4" fill="#1F4E5F"/><ellipse cy="22" rx="8" ry="10" fill="#B85C74"/><text y="80">Miedo</text></g>
+    <g transform="translate(410,720)"><circle r="50" fill="#F28FA6" stroke="#B85C74" stroke-width="3"/><path d="M-24 -14 L-4 -6 M24 -14 L4 -6" stroke="#1F4E5F" stroke-width="4"/><circle cx="-14" cy="0" r="5" fill="#1F4E5F"/><circle cx="14" cy="0" r="5" fill="#1F4E5F"/><path d="M-16 26 Q0 14 16 26" stroke="#B85C74" stroke-width="4" fill="none"/><text y="80">Tristeza</text></g>
+    <g transform="translate(560,720)"><circle r="50" fill="#F28FA6" stroke="#B85C74" stroke-width="3"/><circle cx="-14" cy="-8" r="6" fill="#1F4E5F"/><circle cx="14" cy="-8" r="6" fill="#1F4E5F"/><path d="M-6 18 h12" stroke="#B85C74" stroke-width="4"/><circle cx="30" cy="20" r="5" fill="none" stroke="#3C7A6B" stroke-width="2"/><circle cx="38" cy="5" r="3" fill="none" stroke="#3C7A6B" stroke-width="2"/><text y="80">Sin voz</text></g>
+    <g transform="translate(710,720)"><circle r="50" fill="#F28FA6" stroke="#B85C74" stroke-width="3"/><path d="M-24 -18 L-4 -12 M24 -18 L4 -12" stroke="#1F4E5F" stroke-width="4"/><circle cx="-14" cy="-4" r="6" fill="#1F4E5F"/><circle cx="14" cy="-4" r="6" fill="#1F4E5F"/><path d="M-14 20 h28" stroke="#B85C74" stroke-width="4"/><text y="80">Determinación</text></g>
+    <g transform="translate(860,720)"><circle r="50" fill="#F28FA6" stroke="#B85C74" stroke-width="3"/><path d="M-22 -8 Q-12 -20 -2 -8 M8 -8 Q18 -20 28 -8" stroke="#1F4E5F" stroke-width="4" fill="none"/><ellipse cy="22" rx="12" ry="14" fill="#B85C74"/><path d="M45 -10 q10 -10 20 0 M50 10 q12 -10 24 0" stroke="#F5A65B" stroke-width="3" fill="none"/><text y="80">Canto</text></g>
+  </g>
+
+  <!-- Paleta -->
+  <text x="1240" y="160" font-size="24" font-weight="bold" fill="#1F4E5F">Paleta</text>
+  <g font-size="16" fill="#333">
+    <rect x="1240" y="180" width="70" height="70" fill="#F28FA6"/><text x="1325" y="222">Base  #F28FA6</text>
+    <rect x="1240" y="265" width="70" height="70" fill="#E27A93"/><text x="1325" y="307">Sombra  #E27A93</text>
+    <rect x="1240" y="350" width="70" height="70" fill="#FBD3DC"/><text x="1325" y="392">Luz / vientre  #FBD3DC</text>
+    <rect x="1240" y="435" width="70" height="70" fill="#B85C74"/><text x="1325" y="477">Línea  #B85C74</text>
+    <rect x="1240" y="520" width="70" height="70" fill="#1F4E5F"/><text x="1325" y="562">Ojos  #1F4E5F</text>
+  </g>
+  <text x="1240" y="640" font-size="18" fill="#555">Notas</text>
+  <g font-size="15" fill="#555">
+    <text x="1240" y="668">• Sin dientes visibles: rasgo amable.</text>
+    <text x="1240" y="693">• Hocico curvo hacia arriba = sonrisa.</text>
+    <text x="1240" y="718">• Aleta dorsal baja (rasgo real de la especie).</text>
+    <text x="1240" y="743">• Cuello flexible: la cabeza gira hasta 90°.</text>
+    <text x="1240" y="768">• Burbujas verdes = sin voz.</text>
+    <text x="1240" y="793">• Ondas naranjas = canto.</text>
+  </g>
+</svg>
